@@ -1,5 +1,5 @@
 # User guide
-It might be a bit confusing for new users, but due to the way it was released, it involves a few steps to set everything up correctly. Please spend a few minutes to read the following guide.
+It might be a bit confusing for new users, but due to the way it was released, it involves a few steps to set everything up correctly. Please spend a few minutes to read the following guide. It is based on the original thps-mods thread over here http://www.thps-mods.com/forum/viewtopic.php?f=3&t=5429
 
 1. [Files to download](#files-to-download)
 2. [Installation](#installation)
@@ -8,10 +8,12 @@ It might be a bit confusing for new users, but due to the way it was released, i
 5. [Troubleshooting](#troubleshooting)
 
 ## Files to download
-* download main ```r4prev2``` patch data (this includes launcher and some extra data required)\
-[http://thps-mods.com/forum/download/file.php?id=509](http://thps-mods.com/forum/download/file.php?id=509)
-* download "smaller" exe, which is the only target EXE this patch supports\
+This repository provides the complete source code for the patch DLL, but it still requires some additional data included in previous releases.
+
+* for the first time install, download "smaller" exe, which is the only target EXE this patch supports. It's a common NoCD patch for this game.\
 [http://thps-mods.com/cracks/THPS2crack.rar](http://thps-mods.com/cracks/THPS2crack.rar)
+* download main ```v4prev2``` patch data (this includes launcher and some extra data required)\
+[http://thps-mods.com/forum/download/file.php?id=509](http://thps-mods.com/forum/download/file.php?id=509)
 * download latest DLL file from this repo (addresses bugs found since the initial patch release)\
 [https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest](https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest)
 * ```optional``` if you want additional content for the game from other big guns engine games (levels, skins, textures, etc)\
