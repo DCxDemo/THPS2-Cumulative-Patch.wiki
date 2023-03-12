@@ -14,11 +14,11 @@ It might be a bit confusing for new users, but due to the way it was released, i
 [http://thps-mods.com/cracks/THPS2crack.rar](http://thps-mods.com/cracks/THPS2crack.rar)
 * download latest DLL file from this repo (addresses bugs found since the initial patch release)\
 [https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest](https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest)
-* [optional] if you want additional content for the game from other big guns engine games (levels, skins, textures, etc)\
+* ```optional``` if you want additional content for the game from other big guns engine games (levels, skins, textures, etc)\
 [https://www.mediafire.com/file/whup25nbu7yfqsu/th2_content_pack.7z/file](https://www.mediafire.com/file/whup25nbu7yfqsu/th2_content_pack.7z/file)
-* [optional] if you wish to run the game in DDRAW windowed mode\
+* ```optional``` if you wish to run the game in DDRAW windowed mode\
 [http://www.thps-mods.com/forum/download/file.php?id=511](http://www.thps-mods.com/forum/download/file.php?id=511)
-* [optional] if you wish to run the game using D3D12 wrapper\
+* ```optional``` if you wish to run the game using D3D12 wrapper\
 [https://sherief.fyi/post/tony-hawks-pro-cleanup/](https://sherief.fyi/post/tony-hawks-pro-cleanup/)
 
 ## Installation
