@@ -21,7 +21,7 @@ This repository provides the complete source code for the patch DLL, but it stil
 * ```optional``` if you wish to run the game in DDRAW windowed mode\
 [http://www.thps-mods.com/forum/download/file.php?id=511](http://www.thps-mods.com/forum/download/file.php?id=511)
 * ```optional``` if you wish to run the game using D3D12 wrapper\
-[https://sherief.fyi/post/tony-hawks-pro-cleanup/](https://sherief.fyi/post/tony-hawks-pro-cleanup/)
+[https://sherief.fyi/post/tony-hawks-pro-overkill/](https://sherief.fyi/post/tony-hawks-pro-overkill/)
 
 ## Installation
 * extract everything you downloaded to your THPS2 root folder (where THawk2.exe is located)
