@@ -14,7 +14,7 @@ This repository provides the complete source code for the patch DLL, but it stil
 [http://thps-mods.com/cracks/THPS2crack.rar](http://thps-mods.com/cracks/THPS2crack.rar)
 * download main ```v4prev2``` patch data (this includes launcher and some extra data required)\
 [http://thps-mods.com/forum/download/file.php?id=509](http://thps-mods.com/forum/download/file.php?id=509)
-* download latest DLL file from this repo (addresses bugs found since the initial patch release)\
+* download latest release from this repo (addresses bugs found since the initial patch release)\
 [https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest](https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest)
 * ```optional``` if you want additional content for the game from other big guns engine games (levels, skins, textures, etc)\
 [https://www.mediafire.com/file/whup25nbu7yfqsu/th2_content_pack.7z/file](https://www.mediafire.com/file/whup25nbu7yfqsu/th2_content_pack.7z/file)
@@ -24,7 +24,7 @@ This repository provides the complete source code for the patch DLL, but it stil
 [https://sherief.fyi/post/tony-hawks-pro-overkill/](https://sherief.fyi/post/tony-hawks-pro-overkill/)
 
 ## Installation
-* extract everything you downloaded to your THPS2 root folder (where THawk2.exe is located)
+* extract everything you downloaded to your THPS2 root folder (where THawk2.exe is located) in the order listed above (make sure to overwrite files with the newer ones, if prompted)
 * ```Important!``` replace THawk2.exe with the downloaded "smaller exe".
 * if you're also going to install windowed plugin or content pack, simply unpack those to your THPS2 folder too
 * use ```th2patchlauncher.exe``` to change options and launch the game
