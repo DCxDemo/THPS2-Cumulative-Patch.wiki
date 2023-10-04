@@ -34,7 +34,6 @@ _Note: your OS user must be granted permissions to write and modify the THPS2 fo
 
 ## Known patch bugs
 * main menu wheel is twice smaller than it should be, but at least visible
-* second FMV after you beat Bullring level in career crashes the game. Either beat this level on vanilla exe, or rename vids folder, beat the game, save, then rename back.
 * level sounds are messed up (especially in MHPB and THPS3 levels)
 * some THPS3 levels are crashing in certain areas
 
@@ -44,6 +43,7 @@ _Note: your OS user must be granted permissions to write and modify the THPS2 fo
 * [THPS4 preview](https://www.youtube.com/watch?v=tl9ik1OX_zA)
 * [MHPB preview](https://www.youtube.com/watch?v=Q__KyNDtmkI)
 * [Roswell 2x textures preview](https://www.youtube.com/watch?v=s5-OcuQebZE)
+
 
 ## Troubleshooting
 
@@ -77,8 +77,8 @@ A: The port is written in a way so it will close whenever graphic device is lost
 Q: Main wheel menu is not visible\
 A: It was the issue prior v4prev2. Install latest version. It should be visible in 1080p.
 
-Q: Game crashes after some videos.\
-A: Known bug related to resolution patch code. You can avoid crashing by renaming/removing problematic videos.
+Q: Game crashes after some videos (Bullring competition).\
+A: Original game bug. You can avoid crashing by renaming/removing problematic videos or running the game in software rendering mode.
 
 Q: Game crashes/freezes in some THPS3 levels\
 A: Unfortunately, you'll have to avoid problematic areas.
