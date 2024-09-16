@@ -1,6 +1,8 @@
 # User guide
 It might be a bit confusing for new users, but due to the way it was released, it involves a few steps to set everything up correctly. Please spend a few minutes to read the following guide. It is based on the original thps-mods thread over here http://www.thps-mods.com/forum/viewtopic.php?f=3&t=5429
 
+*Since thps-mods forum is down, you'll have to join LegacyThps Discord to download the files listed.*
+
 1. [Files to download](#files-to-download)
 2. [Installation](#installation)
 3. [Known patch bugs](#known-patch-bugs)
