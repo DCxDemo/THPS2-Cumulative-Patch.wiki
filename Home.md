@@ -1,5 +1,5 @@
 # User guide
-It might be a bit confusing for new users, but due to the way it was released, it involves a few steps to set everything up correctly. Please spend a few minutes to read the following guide. It is based on the original thps-mods thread over here http://www.thps-mods.com/forum/viewtopic.php?f=3&t=5429
+It might be a bit confusing for new users, but due to the way it was released, it involves a few steps to set everything up correctly. Please spend a few minutes to read the following guide. It is based on the original thps-mods thread over here [original thread dead link](http://www.thps-mods.com/forum/viewtopic.php?f=3&t=5429), [archived link (use this)](https://web.archive.org/web/20231012105758/http://www.thps-mods.com/forum/viewtopic.php?f=3&t=5429)
 
 *Since thps-mods forum is down, you'll have to join LegacyThps Discord to download the files listed.*
 
