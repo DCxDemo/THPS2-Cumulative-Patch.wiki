@@ -24,6 +24,7 @@ This repository provides the complete source code for the patch DLL, but it stil
 [http://www.thps-mods.com/forum/download/file.php?id=511](http://www.thps-mods.com/forum/download/file.php?id=511)
 * ```optional``` if you wish to run the game using D3D12 wrapper\
 [https://sherief.fyi/post/tony-hawks-pro-overkill/](https://sherief.fyi/post/tony-hawks-pro-overkill/)
+* ```optional``` Alternative DirectDraw wrapper that works with THPS2: [DDrawCompat](https://github.com/narzoul/DDrawCompat)
 
 ## Installation
 * extract everything you downloaded to your THPS2 root folder (where THawk2.exe is located) in the order listed above (make sure to overwrite files with the newer ones, if prompted)
@@ -48,48 +49,57 @@ _Note: your OS user must be granted permissions to write and modify the THPS2 fo
 
 
 ## Troubleshooting
+*Whenever the game crashes, you can check the ```THPCERR.LOG``` file. It may list the exact problem you're facing.*
 
 Q: Following error message shows up: "The code execution cannot proceed because MSVCP100.dll was not found..."\
-A: You don't have Microsoft Visual C++ 2010 Redistributable Package installed on your machine.
+A: ```generic problem``` You don't have Microsoft Visual C++ 2010 Redistributable Package installed on your machine.
+```
+MSVCP stands for "MicroSoftVisualCPlusPlus" and the number denotes the required version.
+* 10 - 2010
+* 11 - 2012
+* 12 - 2013
+* 14 - 2015-2022
+More info: https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B
+```
 
 Q: Launcher says exe is incorrect.\
-A: You'll have to download "smaller" exe.
+A: ```patch specific problem``` You'll have to download "smaller" exe.
 
 Q: Game doesn't launch, log says something about sound device.\
-A: THPS2 won't launch if you don't have at least 1 sound device enabled in your system.
+A: ```game specific problem``` THPS2 won't launch if you don't have at least 1 sound device enabled in your system.
 
 Q: Game crashes, log says something like "can't read/load file"\
-A: Make sure DATAPATH in th2_opt.cfg is correct. Often an issue when you moved game folder to a different location. Simply remove the cfg file, then launch the game.
+A: ```game specific problem``` Make sure DATAPATH in th2_opt.cfg is correct. Often becomes an issue after you've moved game folder to a different location. Simply remove the cfg file, then launch the game. It will create an empty configuration for you. You can also fix the paths manually.
 
 Q: Game doesn't launch on Windows 10, throws 0xc0000022 error.\
-A: This is an old DirectDraw game. You'll have to enable Legacy Component called Direct Play on our system.
+A: ```generic problem``` This is an old DirectDraw game. You'll have to enable Legacy Component called Direct Play on your system.
 
 Q: Game crashes in QHD/4K.\
-A: Unfortunately DirectDraw's texture buffer is limited to 2048x2048. Nothing beyond that size will work.
+A: ```generic problem``` Unfortunately DirectDraw's texture buffer is limited to 2048x2048. Nothing beyond that size will work.
 
 Q: Window title and borders do not disappear in fullscreen and/or choppy framerate on Windows 10\
-A: You'll have to make it borderless windowed, using this plugin: [viewtopic.php?t=5519](http://www.thps-mods.com/forum/viewtopic.php?t=5519)
+A: ```generic problem``` You'll have to make it borderless windowed, using this plugin: [viewtopic.php?t=5519](http://www.thps-mods.com/forum/viewtopic.php?t=5519)
 
 Q: Game crashes/freezes at skater/level selection screens\
-A: Most likely you don't have LevelPack and skater packs installed. You just have to download content pack file to fix this.
+A: ```patch specific problem``` Most likely you don't have LevelPack and skater packs installed. You just have to download content pack file to fix this.
 
 Q: Game closes on Alt-Tab\
-A: The port is written in a way so it will close whenever graphic device is lost by application. Partially fixed by making it borderless windowed, but will still close on Ctrl-Alt-Del though.
+A: ```game specific problem``` The port is written in a way so it will close whenever graphic device is lost by application. Partially fixed by making it borderless windowed, but will still close on Ctrl-Alt-Del though.
 
 Q: Main wheel menu is not visible\
-A: It was the issue prior v4prev2. Install latest version. It should be visible in 1080p.
+A: ```patch specific problem``` It was the issue prior v4prev2. Install latest version. It should be visible in 1080p.
 
 Q: Game crashes after some videos (Bullring competition).\
-A: Original game bug. You can avoid crashing by renaming/removing problematic videos or running the game in software rendering mode.
+A: ```game specific problem``` This is the original game bug. You can avoid crashing by renaming/removing problematic videos or running the game in software rendering mode.
 
 Q: Game crashes/freezes in some THPS3 levels\
-A: Unfortunately, you'll have to avoid problematic areas.
+A: ```patch specific problem``` Unfortunately, you'll have to avoid problematic areas.
 
 Q: Some MHPB levels don't have rails and/or some parts of the level are not loaded.\
-A: Unfortunately, this is the only way to load these levels at this point.
+A: ```patch specific problem``` Unfortunately, this is the only way to load these levels at this point.
 
 Q: Some levels have missing/wrong sounds all over.\
-A: New levels keep using THPS2 sound banks, hence some sounds may be missing or in a different order.
+A: ```patch specific problem``` New levels keep using THPS2 sound banks, hence some sounds may be missing or in a different order.
 
 Q: FPS is inconsistent, constantly slows down/speeds up when Unlock FPS option is selected\
-A: Force vsync in your GPU driver utility. If that fails, use some 3rd party software to lock at 60fps like (MSI Afterburner).
+A: ```game specific problem``` Force vsync in your GPU driver utility. If that fails, use some 3rd party software to lock at 60fps like (MSI Afterburner).
