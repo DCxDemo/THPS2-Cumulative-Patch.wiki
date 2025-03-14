@@ -74,7 +74,7 @@ A: ```game specific problem``` Make sure DATAPATH in th2_opt.cfg is correct. Oft
 Q: Game doesn't launch on Windows 10, throws 0xc0000022 error.  
 A: ```generic problem``` This is an old DirectDraw game. You'll have to enable Legacy Component called Direct Play on your system.
 
-Q: Game crashes in QHD/4K (shows up DDERR_INVALIDOBJECT error message)  
+Q: Game crashes in QHD/4K (shows up DDERR_INVALIDOBJECT error message in the log)  
 A: ```generic problem``` Unfortunately DirectDraw's texture buffer is limited to 2048x2048. Nothing beyond that size will work.
 
 Q: Window title and borders do not disappear in fullscreen and/or choppy framerate on Windows 10  
