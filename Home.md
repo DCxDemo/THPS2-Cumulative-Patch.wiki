@@ -75,7 +75,7 @@ Q: Game doesn't launch on Windows 10, throws 0xc0000022 error.
 A: ```generic problem``` This is an old DirectDraw game. You'll have to enable Legacy Component called Direct Play on your system.
 
 Q: Game crashes in QHD/4K (shows up DDERR_INVALIDOBJECT error message in the log)  
-A: ```generic problem``` Unfortunately DirectDraw's texture buffer is limited to 2048x2048. Nothing beyond that size will work.
+A: ```generic problem``` Unfortunately DirectDraw's texture buffer is limited to 2048x2048. Nothing beyond that size will work. Use lower resolutions or try DDRAW wrappers to stretch the image.
 
 Q: Window title and borders do not disappear in fullscreen and/or choppy framerate on Windows 10  
 A: ```generic problem``` You'll have to make it borderless windowed, using this plugin: [viewtopic.php?t=5519](http://www.thps-mods.com/forum/viewtopic.php?t=5519)
@@ -95,7 +95,7 @@ A: ```game specific problem``` This is the original game bug. You can avoid cras
 Q: Game crashes/freezes in some THPS3 levels  
 A: ```patch specific problem``` Unfortunately, you'll have to avoid problematic areas.
 
-Q: Some MHPB levels don't have rails and/or some parts of the level are not loaded.\
+Q: Some MHPB levels don't have rails and/or some parts of the level are not loaded.  
 A: ```patch specific problem``` Unfortunately, this is the only way to load these levels at this point.
 
 Q: Some levels have missing/wrong sounds all over.  
