@@ -10,10 +10,12 @@ It might be a bit confusing for new users, but due to the way it was released, i
 ## Files to download
 This repository provides the complete source code for the patch DLL, but it still requires some additional data included in previous releases.
 
-*Important: if any links go down, you can always find missing files on the LegacyThps Discord, pinned in the ```#th2-cumulative-patch``` channel*
+*Important: if any links go down, you can always find missing files on the [LegacyThps Discord](https://discord.gg/vTWucHS), pinned in the ```#th2-cumulative-patch``` channel*
 
 * for the first time install, download "smaller" exe, which is the only target EXE this patch supports. It's a common NoCD patch for this game.\
-[http://thps-mods.com/cracks/THPS2crack.rar](http://thps-mods.com/cracks/THPS2crack.rar)
+[http://thps-mods.com/cracks/THPS2crack.rar](http://thps-mods.com/cracks/THPS2crack.rar)  
+*thps-mods is not using secure protocol (https), so browsers block the download.  
+You still can download it directly, unless the site itself goes down. in that case, check the Discord*  
 * download main ```v4prev2``` patch data (this includes launcher and some extra data required)\
 [http://thps-mods.com/forum/download/file.php?id=509](http://thps-mods.com/forum/download/file.php?id=509)
 * download latest release from this repo (addresses bugs found since the initial patch release)\
