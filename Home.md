@@ -12,6 +12,8 @@ It might be a bit confusing for new users, but due to the way it was released, i
 ## Files to download
 This repository provides the complete source code for the patch DLL, but it still requires some additional data included in previous releases.
 
+*Important: you can always find missing files on the LegacyThps Discord, pinned in the ```#th2-cumulative-patch``` channel*
+
 * for the first time install, download "smaller" exe, which is the only target EXE this patch supports. It's a common NoCD patch for this game.\
 [http://thps-mods.com/cracks/THPS2crack.rar](http://thps-mods.com/cracks/THPS2crack.rar)
 * download main ```v4prev2``` patch data (this includes launcher and some extra data required)\
@@ -38,7 +40,7 @@ _Note: your OS user must be granted permissions to write and modify the THPS2 fo
 ## Known patch bugs
 * main menu wheel is twice smaller than it should be, but at least visible
 * level sounds are messed up (especially in MHPB and THPS3 levels)
-* some THPS3 levels are crashing in certain areas
+* some THPS3 levels are crashing in certain areas (this is mostly caused by missing proper audio tables)
 
 ## Video showcase
 * [Patch showcase (1080p60fps)](https://www.youtube.com/watch?v=1eHHqhsgC6w)
