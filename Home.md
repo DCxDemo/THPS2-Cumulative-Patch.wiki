@@ -59,8 +59,8 @@ MSVCP stands for "MicroSoftVisualCPlusPlus" and the number denotes the required 
 * 11 - 2012
 * 12 - 2013
 * 14 - 2015-2022
-More info: https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B
 ```
+More info: https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B
 
 Q: Launcher says exe is incorrect.  
 A: ```patch specific problem``` You'll have to download "smaller" exe.
@@ -72,7 +72,7 @@ Q: Game crashes, log says something like "can't read/load file"
 A: ```game specific problem``` Make sure DATAPATH in th2_opt.cfg is correct. Often becomes an issue after you've moved game folder to a different location. Simply remove the cfg file, then launch the game. It will create an empty configuration for you. You can also fix the paths manually.
 
 Q: Game doesn't launch on Windows 10, throws 0xc0000022 error.  
-A: ```generic problem``` This is an old DirectDraw game. You'll have to enable Legacy Component called Direct Play on your system.
+A: ```generic problem``` This is an old DirectDraw game. You'll have to enable Legacy Component called [Direct Play](https://en.wikipedia.org/wiki/DirectPlay) on your system. If that won't work right away, try to disable DirectPlay and restart, then enable it again and restart again.
 
 Q: Game crashes in QHD/4K (shows up DDERR_INVALIDOBJECT error message in the log)  
 A: ```generic problem``` Unfortunately DirectDraw's texture buffer is limited to 2048x2048. Nothing beyond that size will work. Use lower resolutions or try DDRAW wrappers to stretch the image.
