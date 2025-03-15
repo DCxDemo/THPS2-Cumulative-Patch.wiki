@@ -51,8 +51,8 @@ _Note: your OS user must be granted permissions to write and modify the THPS2 fo
 ## Troubleshooting
 *Whenever the game crashes, you can check the ```THPCERR.LOG``` file. It may list the exact problem you're facing.*
 
-Q: Following error message shows up: "The code execution cannot proceed because MSVCP100.dll was not found..."\
-A: ```generic problem``` You don't have Microsoft Visual C++ 2010 Redistributable Package installed on your machine.
+Q: Following error message shows up: "The code execution cannot proceed because MSVCP<any_number_here>.dll was not found..."\
+A: ```generic problem``` You don't have Microsoft Visual C++ Redistributable Package installed on your machine.
 ```
 MSVCP stands for "MicroSoftVisualCPlusPlus" and the number denotes the required version.
 * 10 - 2010
