@@ -1,8 +1,6 @@
 # User guide
 It might be a bit confusing for new users, but due to the way it was released, it involves a few steps to set everything up correctly. Please spend a few minutes to read the following guide. It is based on the original thps-mods thread over here [original thread dead link](http://www.thps-mods.com/forum/viewtopic.php?f=3&t=5429), [archived link (use this)](https://web.archive.org/web/20231012105758/http://www.thps-mods.com/forum/viewtopic.php?f=3&t=5429)
 
-*Since thps-mods forum is down, you'll have to join LegacyThps Discord to download the files listed.*
-
 1. [Files to download](#files-to-download)
 2. [Installation](#installation)
 3. [Known patch bugs](#known-patch-bugs)
@@ -12,7 +10,7 @@ It might be a bit confusing for new users, but due to the way it was released, i
 ## Files to download
 This repository provides the complete source code for the patch DLL, but it still requires some additional data included in previous releases.
 
-*Important: you can always find missing files on the LegacyThps Discord, pinned in the ```#th2-cumulative-patch``` channel*
+*Important: if any links go down, you can always find missing files on the LegacyThps Discord, pinned in the ```#th2-cumulative-patch``` channel*
 
 * for the first time install, download "smaller" exe, which is the only target EXE this patch supports. It's a common NoCD patch for this game.\
 [http://thps-mods.com/cracks/THPS2crack.rar](http://thps-mods.com/cracks/THPS2crack.rar)
