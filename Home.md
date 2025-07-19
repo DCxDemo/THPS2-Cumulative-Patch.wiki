@@ -37,6 +37,9 @@ You still can download it directly, unless the site itself goes down. in that ca
 
 _Note: your OS user must be granted permissions to write and modify the THPS2 folder (or you can launch it as admin)_
 
+## Music editing
+* [[Music editing]]
+
 ## Known patch bugs
 * main menu wheel is twice smaller than it should be, but at least visible
 * level sounds are messed up (especially in MHPB and THPS3 levels)
