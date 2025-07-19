@@ -6,6 +6,7 @@ It might be a bit confusing for new users, but due to the way it was released, i
 3. [Known patch bugs](#known-patch-bugs)
 4. [Video showcase](#video-showcase)
 5. [Troubleshooting](#troubleshooting)
+6. [[Music editing]]
 
 ## Files to download
 This repository provides the complete source code for the patch DLL, but it still requires some additional data included in previous releases.
@@ -36,9 +37,6 @@ You still can download it directly, unless the site itself goes down. in that ca
 * you can create a shortcut to the launcher on your desktop with -F key to skip the launcher window
 
 _Note: your OS user must be granted permissions to write and modify the THPS2 folder (or you can launch it as admin)_
-
-## Music editing
-* [[Music editing]]
 
 ## Known patch bugs
 * main menu wheel is twice smaller than it should be, but at least visible
