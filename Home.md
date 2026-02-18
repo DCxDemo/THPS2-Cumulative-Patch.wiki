@@ -16,16 +16,17 @@ This repository provides the complete source code for the patch DLL, but it stil
 * for the first time install, download "smaller" exe, which is the only target EXE this patch supports. It's a common NoCD patch for this game.\
 [http://thps-mods.com/cracks/THPS2crack.rar](https://web.archive.org/web/20160410175109/http://thps-mods.com/cracks/THPS2crack.rar) (archive.org link)
 * download main ```v4prev2``` patch data (this includes launcher and some extra data required)\
-[http://thps-mods.com/forum/download/file.php?id=509](http://thps-mods.com/forum/download/file.php?id=509)
+[https://www.mediafire.com/file/9bm1qcfyux621ec/th2patch_v4prev2.7z/file](https://www.mediafire.com/file/9bm1qcfyux621ec/th2patch_v4prev2.7z/file)
 * download latest release from this repo (addresses bugs found since the initial patch release)\
 [https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest](https://github.com/DCxDemo/THPS2-Cumulative-Patch/releases/latest)
 * ```optional``` if you want additional content for the game from other big guns engine games (levels, skins, textures, etc)\
 [https://www.mediafire.com/file/whup25nbu7yfqsu/th2_content_pack.7z/file](https://www.mediafire.com/file/whup25nbu7yfqsu/th2_content_pack.7z/file)
 * ```optional``` if you wish to run the game in DDRAW windowed mode\
-[http://www.thps-mods.com/forum/download/file.php?id=511](http://www.thps-mods.com/forum/download/file.php?id=511)
+[https://www.mediafire.com/file/x7royqs4gpamyil/wndmode.zip/file](https://www.mediafire.com/file/x7royqs4gpamyil/wndmode.zip/file)
 * ```optional``` if you wish to run the game using D3D12 wrapper\
 [https://sherief.fyi/post/tony-hawks-pro-overkill/](https://sherief.fyi/post/tony-hawks-pro-overkill/)
 * ```optional``` Alternative DirectDraw wrapper that works with THPS2: [DDrawCompat](https://github.com/narzoul/DDrawCompat)
+* ```optional``` Yet another general purpose wrapper: [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2)
 
 ## Installation
 * extract everything you downloaded to your THPS2 root folder (where THawk2.exe is located) in the order listed above (make sure to overwrite files with the newer ones, if prompted)
