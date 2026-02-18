@@ -80,7 +80,7 @@ Q: Game crashes in QHD/4K (shows up DDERR_INVALIDOBJECT error message in the log
 A: ```generic problem``` Unfortunately DirectDraw's texture buffer is limited to 2048x2048. Nothing beyond that size will work. Use lower resolutions or try DDRAW wrappers to stretch the image.
 
 Q: Window title and borders do not disappear in fullscreen and/or choppy framerate on Windows 10  
-A: ```generic problem``` You'll have to make it borderless windowed, using this plugin: [viewtopic.php?t=5519](http://www.thps-mods.com/forum/viewtopic.php?t=5519)
+A: ```generic problem``` You'll have to make it borderless windowed, using any of the optional ddraw wrappers.
 
 Q: Game crashes/freezes at skater/level selection screens  
 A: ```patch specific problem``` Most likely you don't have LevelPack and skater packs installed. You just have to download content pack file to fix this.
@@ -89,7 +89,11 @@ Q: Game closes on Alt-Tab
 A: ```game specific problem``` The port is written in a way so it will close whenever graphic device is lost by application. Partially fixed by making it borderless windowed, but will still close on Ctrl-Alt-Del though.
 
 Q: Main wheel menu is not visible  
-A: ```patch specific problem``` It was the issue prior v4prev2. Install latest version. It should be visible in 1080p.
+A: ```patch specific problem``` The original main menu is rendered at 640x480, then it swaps to higher res for the gameplay. \
+Problem is, the resolution switch is quite unstable on modern systems, so for the patch it was decided to stick to higher res in the menu. \
+But unfortunately, it stretches the wheel sprite beyond the allowed size, hence it refuses to render. \
+A clunky workaround is to replace S2WHEEL.BMP file with a smaller version. It makes it smaller, but at least visible. \
+Keep in mind it must be a 24-bit image, and transparent pixels must be exactly magenta (255,0,255).
 
 Q: Game crashes after some videos (Bullring competition).  
 A: ```game specific problem``` This is the original game bug. You can avoid crashing by renaming/removing problematic videos or running the game in software rendering mode.
